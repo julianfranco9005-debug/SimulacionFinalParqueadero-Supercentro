@@ -7,6 +7,8 @@
 **Repositorio:** SimulacionFinalParqueadero-Supercentro
 
 ---
+Video enlace en Google Drive
+https://drive.google.com/file/d/1mJYVJiQ1UHOPMYn7YQ9rIg95PijlLXJ-/view?usp=sharing
 
 ## 1. Descripción del proyecto
 
@@ -94,7 +96,7 @@ El documento PDF del laboratorio se encuentra en la carpeta `DocumentoPDF`, dond
 
 **Enlace del video:** 
 
-
+https://drive.google.com/file/d/1mJYVJiQ1UHOPMYn7YQ9rIg95PijlLXJ-/view?usp=drive_link
 
 En el video se explicará el desarrollo del laboratorio, la implementación del modelo de simulación, los procedimientos realizados y la interpretación de los resultados obtenidos.
 
