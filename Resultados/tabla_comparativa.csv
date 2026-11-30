@@ -1,0 +1,10 @@
+Cajero,Indicador,Antes,Después,Diferencia
+1,Espera,15.634,14.621,-1.013
+1,Servicio,3.614,3.617,0.003
+1,Tiempo_sistema,19.248,18.238,-1.01
+2,Espera,14.325,15.554,1.229
+2,Servicio,3.608,3.631,0.023
+2,Tiempo_sistema,17.933,19.186,1.252
+3,Espera,16.173,15.502,-0.671
+3,Servicio,3.575,3.586,0.011
+3,Tiempo_sistema,19.748,19.088,-0.66
