@@ -1,43 +1,48 @@
-# Resultados de la simulación
+# RESULTADOS DE LA SIMULACIÓN
 
 ## Descripción
 
-Esta carpeta contiene las evidencias gráficas y los resultados obtenidos durante el desarrollo del Laboratorio Final de Simulación del sistema de pago de parqueaderos del Centro Comercial Supercentro.
+Esta carpeta contiene los archivos gráficos y tabulares obtenidos durante el desarrollo del laboratorio final de simulación del sistema de parqueaderos del Centro Comercial Supercentro.
 
-Los archivos permiten visualizar y analizar el comportamiento de los tres cajeros independientes, los tiempos de espera, los tiempos de servicio y el comportamiento general del sistema mediante técnicas de simulación y teoría de colas.
+Los archivos permiten visualizar y analizar el comportamiento del sistema, comparar los cajeros y evaluar la estrategia de mejora propuesta.
 
 ## Contenido de la carpeta
 
-### 1. Análisis de resultados de la simulación
+Se incluyen los siguientes tipos de archivos:
 
-- `Primera evidencia resultados de las 30 réplicas.png`: evidencia de los resultados obtenidos durante las réplicas de simulación.
-- `Diagrama V&V.png`: representación del proceso de verificación y validación del modelo.
-- `Comparación de parámetros y muestras.png`: comparación de parámetros y muestras utilizadas en el análisis.
-- `Gráfica comparativa de los dos escenarios.png`: comparación gráfica de los escenarios evaluados.
-- `Gráfico de espera promedio.png`: representación del tiempo promedio de espera.
-- `Tiempo promedio de espera por tipo de usuario.png`: análisis de los tiempos de espera según el tipo de usuario.
-- `Tiempo promedio de espera de los tres cajeros.png`: comparación de los tiempos promedio de espera de los cajeros.
+### 1. Gráficas de simulación
 
-### 2. Comparación antes y después de eliminar el estado transitorio
+Representaciones gráficas utilizadas para analizar:
 
-Se incluyen las siguientes gráficas correspondientes al punto 5:
+- Evolución de los tiempos promedio de espera.
+- Comportamiento de los tres cajeros.
+- Tiempos de espera por tipo de usuario.
+- Resultados de las 30 réplicas.
+- Comparación entre los escenarios de tres y cuatro cajeros.
+- Comparación de resultados antes y después de eliminar el estado transitorio.
 
-- `comparacion_espera.png`: comparación del tiempo promedio de espera.
-- `comparacion_servicio.png`: comparación del tiempo promedio de servicio.
-- `comparacion_tiempo_sistema.png`: comparación del tiempo promedio en el sistema.
-- `tabla_comparativa.csv`: tabla con los valores numéricos antes y después de eliminar el estado transitorio.
+### 2. Tablas de resultados
 
-También se conservan las gráficas originales del punto 5 como evidencias complementarias.
+Archivos que contienen información estadística de la simulación, incluyendo promedios, tiempos de espera, tiempos de servicio y otros indicadores de desempeño.
 
-## Objetivo de los resultados
+### 3. Archivo CSV
 
-Presentar de manera organizada los resultados obtenidos en la simulación, facilitando la interpretación de los indicadores de desempeño y la comparación del comportamiento del sistema antes y después de eliminar el estado transitorio.
+`tabla_comparativa.csv`
 
-## Formato de los archivos
+Contiene los datos de comparación de los indicadores antes y después de eliminar el periodo transitorio.
 
-- PNG: evidencias y representaciones gráficas.
-- CSV: datos numéricos de la comparación.
+## Resultados principales
 
-## Nota
+La simulación comparativa presentó los siguientes resultados:
 
-Los resultados de esta carpeta complementan el código fuente de Python y el informe PDF del laboratorio final, permitiendo consultar las evidencias del desarrollo y análisis de la simulación.
+| Indicador | 3 cajeros | 4 cajeros |
+|---|---:|---:|
+| Espera promedio (min) | 15,203 | 0,649 |
+| Tiempo en el sistema (min) | 18,814 | 4,261 |
+| Longitud promedio de cola | 9,766 | 0,417 |
+
+La alternativa de cuatro cajeros con asignación centralizada presentó mejores resultados en los indicadores analizados.
+
+## Propósito
+
+Los archivos de esta carpeta sirven como evidencia gráfica y estadística del desarrollo de la simulación y respaldan los resultados presentados en el informe final.
